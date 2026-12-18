@@ -1,0 +1,4 @@
+/home/megag/CLionProjects/HeliOS/cmake-build-debug/CMakeFiles/kernel.elf.dir
+/home/megag/CLionProjects/HeliOS/cmake-build-debug/CMakeFiles/iso.dir
+/home/megag/CLionProjects/HeliOS/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/megag/CLionProjects/HeliOS/cmake-build-debug/CMakeFiles/rebuild_cache.dir
