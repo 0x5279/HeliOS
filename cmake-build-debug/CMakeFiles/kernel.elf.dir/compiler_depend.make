@@ -4,6 +4,7 @@
 CMakeFiles/kernel.elf.dir/arch/x86_64/gdt.cpp.o: /home/megag/CLionProjects/HeliOS/arch/x86_64/gdt.cpp
 
 CMakeFiles/kernel.elf.dir/arch/x86_64/idt.cpp.o: /home/megag/CLionProjects/HeliOS/arch/x86_64/idt.cpp \
+  /home/megag/CLionProjects/HeliOS/kernel/kernelutils.hpp \
   /home/megag/CLionProjects/HeliOS/arch/x86_64/idt.hpp \
   /usr/include/c++/13/cstdint \
   /usr/include/c++/13/pstl/pstl_config.h \
@@ -71,11 +72,15 @@ CMakeFiles/kernel.elf.dir/arch/x86_64/gdt.cpp.o:
 
 /usr/include/x86_64-linux-gnu/c++/13/bits/os_defines.h:
 
+/usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h:
+
 /home/megag/CLionProjects/HeliOS/arch/x86_64/gdt.cpp:
 
 /usr/include/x86_64-linux-gnu/c++/13/bits/c++config.h:
 
 /home/megag/CLionProjects/HeliOS/arch/x86_64/idt.cpp:
+
+/home/megag/CLionProjects/HeliOS/kernel/kernelutils.hpp:
 
 /usr/include/x86_64-linux-gnu/bits/timesize.h:
 
@@ -92,8 +97,6 @@ CMakeFiles/kernel.elf.dir/arch/x86_64/gdt.cpp.o:
 /usr/include/x86_64-linux-gnu/gnu/stubs-64.h:
 
 /usr/include/features.h:
-
-/usr/include/x86_64-linux-gnu/c++/13/bits/cpu_defines.h:
 
 CMakeFiles/kernel.elf.dir/arch/x86_64/interrupts.asm.o:
 

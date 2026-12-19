@@ -18,38 +18,47 @@ void idt_set_gate(uint8_t vector, void *handler) {
     idt[vector].reserved = 0;
 }
 
+struct IDTGate {
+    uint8_t vector;
+    void (*handler)();
+};
+
 void idt_init() {
     IDTR idtr;
 
     idtr.limit = sizeof(idt) - 1;
     idtr.base = (uint64_t)idt;
 
-    //yeah this is ugly
-    //TODO: refactor this for the love of god
-    idt_set_gate(0, reinterpret_cast<void*>(isr0));
-    idt_set_gate(1, reinterpret_cast<void*>(isr1));
-    idt_set_gate(2, reinterpret_cast<void*>(isr2));
-    idt_set_gate(3, reinterpret_cast<void*>(isr3));
-    idt_set_gate(4, reinterpret_cast<void*>(isr4));
-    idt_set_gate(5, reinterpret_cast<void*>(isr5));
-    idt_set_gate(6, reinterpret_cast<void*>(isr6));
-    idt_set_gate(7, reinterpret_cast<void*>(isr7));
-    idt_set_gate(8, reinterpret_cast<void*>(isr8));
-    idt_set_gate(9, reinterpret_cast<void*>(isr9));
-    idt_set_gate(10, reinterpret_cast<void*>(isr10));
-    idt_set_gate(11, reinterpret_cast<void*>(isr11));
-    idt_set_gate(12, reinterpret_cast<void*>(isr12));
-    idt_set_gate(13, reinterpret_cast<void*>(isr13));
-    idt_set_gate(14, reinterpret_cast<void*>(isr14));
-    idt_set_gate(16, reinterpret_cast<void*>(isr16));
-    idt_set_gate(17, reinterpret_cast<void*>(isr17));
-    idt_set_gate(18, reinterpret_cast<void*>(isr18));
-    idt_set_gate(19, reinterpret_cast<void*>(isr19));
-    idt_set_gate(20, reinterpret_cast<void*>(isr20));
-    idt_set_gate(21, reinterpret_cast<void*>(isr21));
-    idt_set_gate(28, reinterpret_cast<void*>(isr28));
-    idt_set_gate(29, reinterpret_cast<void*>(isr29));
-    idt_set_gate(30, reinterpret_cast<void*>(isr30));
+    IDTGate exceptions[] {   // a vector of all the idt exceptions. Makes it look a little cleaner.
+        {0, isr0},
+        {1, isr1},
+        {2, isr2},
+        {3, isr3},
+        {4, isr4},
+        {5, isr5},
+        {6, isr6},
+        {7, isr7},
+        {8, isr8},
+        {9, isr9},
+        {10, isr10},
+        {11, isr11},
+        {12, isr12},
+        {13, isr13},
+        {14, isr14},
+        {16, isr16},
+        {17, isr17},
+        {18, isr18},
+        {19, isr19},
+        {20, isr20},
+        {21, isr21},
+        {28, isr28},
+        {29, isr29},
+        {30, isr30},
+    };
+
+    for (auto& exception : exceptions) {
+        idt_set_gate(exception.vector, reinterpret_cast<void*>(exception.handler));
+    }
 
     idt_load(&idtr);
 }

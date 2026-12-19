@@ -6,6 +6,7 @@ CMakeFiles/kernel.elf.dir/arch/x86_64/gdt.cpp.o
 
 CMakeFiles/kernel.elf.dir/arch/x86_64/idt.cpp.o
  /home/megag/CLionProjects/HeliOS/arch/x86_64/idt.cpp
+ /home/megag/CLionProjects/HeliOS/kernel/kernelutils.hpp
  /home/megag/CLionProjects/HeliOS/arch/x86_64/idt.hpp
  /usr/include/c++/13/cstdint
  /usr/include/c++/13/pstl/pstl_config.h
