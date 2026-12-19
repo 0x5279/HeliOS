@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/home/megag/CLionProjects/HeliOS/cmake-build-debug",
+  "command": "/usr/bin/c++  -I/home/megag/CLionProjects/HeliOS/include -g -std=gnu++20 -fdiagnostics-color=always -ffreestanding -fno-exceptions -fno-rtti -fno-pie -mno-red-zone -o CMakeFiles/kernel.elf.dir/kernel/kernel.cpp.o -c /home/megag/CLionProjects/HeliOS/kernel/kernel.cpp",
+  "file": "/home/megag/CLionProjects/HeliOS/kernel/kernel.cpp",
+  "output": "CMakeFiles/kernel.elf.dir/kernel/kernel.cpp.o"
+},
+{
+  "directory": "/home/megag/CLionProjects/HeliOS/cmake-build-debug",
+  "command": "/usr/bin/c++  -I/home/megag/CLionProjects/HeliOS/include -g -std=gnu++20 -fdiagnostics-color=always -ffreestanding -fno-exceptions -fno-rtti -fno-pie -mno-red-zone -o CMakeFiles/kernel.elf.dir/arch/x86_64/gdt.cpp.o -c /home/megag/CLionProjects/HeliOS/arch/x86_64/gdt.cpp",
+  "file": "/home/megag/CLionProjects/HeliOS/arch/x86_64/gdt.cpp",
+  "output": "CMakeFiles/kernel.elf.dir/arch/x86_64/gdt.cpp.o"
+},
+{
+  "directory": "/home/megag/CLionProjects/HeliOS/cmake-build-debug",
+  "command": "/usr/bin/c++  -I/home/megag/CLionProjects/HeliOS/include -g -std=gnu++20 -fdiagnostics-color=always -ffreestanding -fno-exceptions -fno-rtti -fno-pie -mno-red-zone -o CMakeFiles/kernel.elf.dir/arch/x86_64/idt.cpp.o -c /home/megag/CLionProjects/HeliOS/arch/x86_64/idt.cpp",
+  "file": "/home/megag/CLionProjects/HeliOS/arch/x86_64/idt.cpp",
+  "output": "CMakeFiles/kernel.elf.dir/arch/x86_64/idt.cpp.o"
+}
+]

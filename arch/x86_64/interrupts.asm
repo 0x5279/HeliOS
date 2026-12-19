@@ -16,8 +16,6 @@ global isr7
 global isr8
 global isr9
 global isr10
-global isr13
-global isr14
 global isr11
 global isr12
 global isr13

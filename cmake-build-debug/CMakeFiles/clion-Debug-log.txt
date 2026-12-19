@@ -1,4 +1,4 @@
 /home/megag/.local/share/JetBrains/Toolbox/apps/clion/bin/cmake/linux/x64/bin/cmake -DCMAKE_BUILD_TYPE=Debug -G "Unix Makefiles" -S /home/megag/CLionProjects/HeliOS -B /home/megag/CLionProjects/HeliOS/cmake-build-debug
--- Configuring done (0.0s)
+-- Configuring done (6.9s)
 -- Generating done (0.0s)
 -- Build files have been written to: /home/megag/CLionProjects/HeliOS/cmake-build-debug
