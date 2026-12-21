@@ -88,12 +88,12 @@ clean: CMakeFiles/iso.dir/clean
 CMakeFiles/kernel.elf.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/kernel.elf.dir/build.make CMakeFiles/kernel.elf.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/kernel.elf.dir/build.make CMakeFiles/kernel.elf.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/megag/CLionProjects/HeliOS/cmake-build-debug/CMakeFiles --progress-num=1,2,3,4,5,6 "Built target kernel.elf"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/megag/CLionProjects/HeliOS/cmake-build-debug/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9 "Built target kernel.elf"
 .PHONY : CMakeFiles/kernel.elf.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/kernel.elf.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/megag/CLionProjects/HeliOS/cmake-build-debug/CMakeFiles 6
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/megag/CLionProjects/HeliOS/cmake-build-debug/CMakeFiles 9
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/kernel.elf.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/megag/CLionProjects/HeliOS/cmake-build-debug/CMakeFiles 0
 .PHONY : CMakeFiles/kernel.elf.dir/rule
@@ -105,7 +105,7 @@ kernel.elf: CMakeFiles/kernel.elf.dir/rule
 # codegen rule for target.
 CMakeFiles/kernel.elf.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/kernel.elf.dir/build.make CMakeFiles/kernel.elf.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/megag/CLionProjects/HeliOS/cmake-build-debug/CMakeFiles --progress-num=1,2,3,4,5,6 "Finished codegen for target kernel.elf"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/megag/CLionProjects/HeliOS/cmake-build-debug/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9 "Finished codegen for target kernel.elf"
 .PHONY : CMakeFiles/kernel.elf.dir/codegen
 
 # clean rule for target.
@@ -125,7 +125,7 @@ CMakeFiles/iso.dir/all: CMakeFiles/kernel.elf.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/iso.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/megag/CLionProjects/HeliOS/cmake-build-debug/CMakeFiles 6
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/megag/CLionProjects/HeliOS/cmake-build-debug/CMakeFiles 9
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/iso.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/megag/CLionProjects/HeliOS/cmake-build-debug/CMakeFiles 0
 .PHONY : CMakeFiles/iso.dir/rule

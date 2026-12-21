@@ -16,5 +16,17 @@
   "command": "/usr/bin/c++  -I/home/megag/CLionProjects/HeliOS/include -g -std=gnu++20 -fdiagnostics-color=always -ffreestanding -fno-exceptions -fno-rtti -fno-pie -mno-red-zone -o CMakeFiles/kernel.elf.dir/arch/x86_64/idt.cpp.o -c /home/megag/CLionProjects/HeliOS/arch/x86_64/idt.cpp",
   "file": "/home/megag/CLionProjects/HeliOS/arch/x86_64/idt.cpp",
   "output": "CMakeFiles/kernel.elf.dir/arch/x86_64/idt.cpp.o"
+},
+{
+  "directory": "/home/megag/CLionProjects/HeliOS/cmake-build-debug",
+  "command": "/usr/bin/c++  -I/home/megag/CLionProjects/HeliOS/include -g -std=gnu++20 -fdiagnostics-color=always -ffreestanding -fno-exceptions -fno-rtti -fno-pie -mno-red-zone -o CMakeFiles/kernel.elf.dir/drivers/vga/vga.cpp.o -c /home/megag/CLionProjects/HeliOS/drivers/vga/vga.cpp",
+  "file": "/home/megag/CLionProjects/HeliOS/drivers/vga/vga.cpp",
+  "output": "CMakeFiles/kernel.elf.dir/drivers/vga/vga.cpp.o"
+},
+{
+  "directory": "/home/megag/CLionProjects/HeliOS/cmake-build-debug",
+  "command": "/usr/bin/c++  -I/home/megag/CLionProjects/HeliOS/include -g -std=gnu++20 -fdiagnostics-color=always -ffreestanding -fno-exceptions -fno-rtti -fno-pie -mno-red-zone -o CMakeFiles/kernel.elf.dir/drivers/keyboard/keyboard.cpp.o -c /home/megag/CLionProjects/HeliOS/drivers/keyboard/keyboard.cpp",
+  "file": "/home/megag/CLionProjects/HeliOS/drivers/keyboard/keyboard.cpp",
+  "output": "CMakeFiles/kernel.elf.dir/drivers/keyboard/keyboard.cpp.o"
 }
 ]

@@ -14,4 +14,6 @@ CMakeFiles/kernel.elf.dir/arch/x86_64/idt.cpp.o: \
  /usr/include/c++/13/pstl/pstl_config.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint-gcc.h \
  /home/megag/CLionProjects/HeliOS/arch/x86_64/idt.hpp \
- /home/megag/CLionProjects/HeliOS/arch/x86_64/../../kernel/kernelutils.hpp
+ /home/megag/CLionProjects/HeliOS/arch/x86_64/../../kernel/kernelutils.hpp \
+ /home/megag/CLionProjects/HeliOS/arch/x86_64/../../drivers/keyboard/keyboard.hpp \
+ /home/megag/CLionProjects/HeliOS/arch/x86_64/../../drivers/vga/vga.hpp

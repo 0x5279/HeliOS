@@ -58,6 +58,7 @@ gdt64_pointer:
 section .text
 
 global _start
+extern run_global_constructors
 extern kernel_main
 
 _start:
@@ -150,7 +151,8 @@ long_mode_start:
     ; Set 64-bit stack
     mov rsp, stack_top
 
-    ; Call C++ kernel
+    ; Call C++ kernel and constructors for driver objects
+    call run_global_constructors
     call kernel_main
 
 

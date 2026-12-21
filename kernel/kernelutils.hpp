@@ -3,6 +3,24 @@
 #include <cstdint>
 #include "../arch/x86_64/idt.hpp"
 
+inline void outb(uint16_t port, uint8_t value) {
+    asm volatile(
+        "outb %0, %1"
+        :
+        : "a"(value), "Nd"(port)
+    );
+}
+
+inline uint8_t inb(uint16_t port) {
+    uint8_t result;
+    asm volatile(
+        "inb %1, %0"
+        : "=a"(result)
+        : "Nd"(port)
+    );
+    return result;
+}
+
 inline char* int_as_string(uint64_t num) {   //temporary function for writing integers.
                                     //TODO: remove ts </3
     static char buffer[32];
@@ -259,4 +277,25 @@ static void panic(InterruptFrame& frame) {
     while (true) {
         asm volatile ("hlt");
     }
+}
+
+static void io_wait() {
+    outb(0x80, 0);
+}
+
+static void pic_remap() {
+    outb(0x20, 0x11); io_wait(); // Initialize master
+    outb(0xA0, 0x11); io_wait(); // Initialize slave
+    outb(0x21, 0x20); io_wait(); // Master vectors 0x20–0x27
+    outb(0xA1, 0x28); io_wait(); // Slave vectors 0x28-0x2F
+    outb(0x21, 0x04); io_wait(); // Slave on master IRQ2
+    outb(0xA1, 0x02); io_wait(); // Slave cascade identity
+    outb(0x21, 0x01); io_wait(); // 8086 mode
+    outb(0xA1, 0x01); io_wait();
+    outb(0x21, 0xFF);            // Mask all master IRQs
+    outb(0xA1, 0xFF);            // Mask all slave IRQs
+}
+
+static void shut_down() {
+    while (true) asm volatile ("hlt");
 }

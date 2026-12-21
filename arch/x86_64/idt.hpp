@@ -33,6 +33,7 @@ enum class IDTVector {
     HYPERVISOR_INJECTION = 28,
     VMM_COMMUNICATION = 29,
     SECURITY_EXCEPTION = 30,
+    KEYBOARD_INTERRUPT = 33,
 };
 
 struct IDTEntry {
@@ -107,5 +108,6 @@ extern "C" void isr21();
 extern "C" void isr28();
 extern "C" void isr29();
 extern "C" void isr30();
+extern "C" void keyboard_isr();
 
 #endif //HELIOS_IDT_HPP

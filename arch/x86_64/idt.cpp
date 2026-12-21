@@ -2,6 +2,8 @@
 
 #include "idt.hpp"
 #include "../../kernel/kernelutils.hpp"
+#include "../../drivers/keyboard/keyboard.hpp"
+#include "../../drivers/vga/vga.hpp"
 
 static IDTEntry idt[256];
 
@@ -60,6 +62,14 @@ void idt_init() {
         idt_set_gate(exception.vector, reinterpret_cast<void*>(exception.handler));
     }
 
+    IDTGate interrupts[] {
+        {33, keyboard_isr},
+    };
+
+    for (auto& interrupt : interrupts) {
+        idt_set_gate(interrupt.vector, reinterpret_cast<void*>(interrupt.handler));
+    }
+
     idt_load(&idtr);
 }
 
@@ -85,6 +95,12 @@ void handle_overflow(InterruptFrame& frame) {
     //else, Terminate the offending process.
 }
 
+void handle_keyboard_interrupt(InterruptFrame& frame) {
+    Keyboard.push_scancode(inb(0x60));
+
+    outb(0x20, 0x20);
+}
+
 extern "C" void interrupt_handler(InterruptFrame* frame)
 {
     const auto vector = static_cast<IDTVector>(frame->vector);
@@ -100,7 +116,8 @@ extern "C" void interrupt_handler(InterruptFrame* frame)
         case IDTVector::CONTROL_PROTECTION:
             handle_process_crash(*frame);
             break;
-        case IDTVector::OVERFLOW:
+        case IDTVector::KEYBOARD_INTERRUPT:
+            handle_keyboard_interrupt(*frame);
             break;
         default:
             panic(*frame);

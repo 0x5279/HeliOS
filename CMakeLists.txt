@@ -12,7 +12,13 @@ add_executable(kernel.elf
         arch/x86_64/gdt.cpp
         arch/x86_64/idt.cpp
         arch/x86_64/idt.hpp
+        arch/x86_64/exceptions.asm
         arch/x86_64/interrupts.asm
+        drivers/vga/vga.cpp
+        drivers/vga/vga.hpp
+        kernel/kernelinfo.h
+        drivers/keyboard/keyboard.cpp
+        drivers/keyboard/keyboard.hpp
 )
 
 target_include_directories(kernel.elf PRIVATE include)

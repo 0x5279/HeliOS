@@ -142,6 +142,14 @@ iso/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/iso.dir/build.make CMakeFiles/iso.dir/build
 .PHONY : iso/fast
 
+arch/x86_64/exceptions.o: arch/x86_64/exceptions.asm.o
+.PHONY : arch/x86_64/exceptions.o
+
+# target to build an object file
+arch/x86_64/exceptions.asm.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kernel.elf.dir/build.make CMakeFiles/kernel.elf.dir/arch/x86_64/exceptions.asm.o
+.PHONY : arch/x86_64/exceptions.asm.o
+
 arch/x86_64/gdt.o: arch/x86_64/gdt.cpp.o
 .PHONY : arch/x86_64/gdt.o
 
@@ -206,6 +214,54 @@ boot/boot.asm.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/kernel.elf.dir/build.make CMakeFiles/kernel.elf.dir/boot/boot.asm.o
 .PHONY : boot/boot.asm.o
 
+drivers/keyboard/keyboard.o: drivers/keyboard/keyboard.cpp.o
+.PHONY : drivers/keyboard/keyboard.o
+
+# target to build an object file
+drivers/keyboard/keyboard.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kernel.elf.dir/build.make CMakeFiles/kernel.elf.dir/drivers/keyboard/keyboard.cpp.o
+.PHONY : drivers/keyboard/keyboard.cpp.o
+
+drivers/keyboard/keyboard.i: drivers/keyboard/keyboard.cpp.i
+.PHONY : drivers/keyboard/keyboard.i
+
+# target to preprocess a source file
+drivers/keyboard/keyboard.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kernel.elf.dir/build.make CMakeFiles/kernel.elf.dir/drivers/keyboard/keyboard.cpp.i
+.PHONY : drivers/keyboard/keyboard.cpp.i
+
+drivers/keyboard/keyboard.s: drivers/keyboard/keyboard.cpp.s
+.PHONY : drivers/keyboard/keyboard.s
+
+# target to generate assembly for a file
+drivers/keyboard/keyboard.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kernel.elf.dir/build.make CMakeFiles/kernel.elf.dir/drivers/keyboard/keyboard.cpp.s
+.PHONY : drivers/keyboard/keyboard.cpp.s
+
+drivers/vga/vga.o: drivers/vga/vga.cpp.o
+.PHONY : drivers/vga/vga.o
+
+# target to build an object file
+drivers/vga/vga.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kernel.elf.dir/build.make CMakeFiles/kernel.elf.dir/drivers/vga/vga.cpp.o
+.PHONY : drivers/vga/vga.cpp.o
+
+drivers/vga/vga.i: drivers/vga/vga.cpp.i
+.PHONY : drivers/vga/vga.i
+
+# target to preprocess a source file
+drivers/vga/vga.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kernel.elf.dir/build.make CMakeFiles/kernel.elf.dir/drivers/vga/vga.cpp.i
+.PHONY : drivers/vga/vga.cpp.i
+
+drivers/vga/vga.s: drivers/vga/vga.cpp.s
+.PHONY : drivers/vga/vga.s
+
+# target to generate assembly for a file
+drivers/vga/vga.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/kernel.elf.dir/build.make CMakeFiles/kernel.elf.dir/drivers/vga/vga.cpp.s
+.PHONY : drivers/vga/vga.cpp.s
+
 kernel/kernel.o: kernel/kernel.cpp.o
 .PHONY : kernel/kernel.o
 
@@ -240,6 +296,7 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... iso"
 	@echo "... kernel.elf"
+	@echo "... arch/x86_64/exceptions.o"
 	@echo "... arch/x86_64/gdt.o"
 	@echo "... arch/x86_64/gdt.i"
 	@echo "... arch/x86_64/gdt.s"
@@ -248,6 +305,12 @@ help:
 	@echo "... arch/x86_64/idt.s"
 	@echo "... arch/x86_64/interrupts.o"
 	@echo "... boot/boot.o"
+	@echo "... drivers/keyboard/keyboard.o"
+	@echo "... drivers/keyboard/keyboard.i"
+	@echo "... drivers/keyboard/keyboard.s"
+	@echo "... drivers/vga/vga.o"
+	@echo "... drivers/vga/vga.i"
+	@echo "... drivers/vga/vga.s"
 	@echo "... kernel/kernel.o"
 	@echo "... kernel/kernel.i"
 	@echo "... kernel/kernel.s"

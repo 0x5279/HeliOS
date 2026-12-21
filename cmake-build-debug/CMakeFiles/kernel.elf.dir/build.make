@@ -120,11 +120,45 @@ CMakeFiles/kernel.elf.dir/arch/x86_64/idt.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/kernel.elf.dir/arch/x86_64/idt.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/megag/CLionProjects/HeliOS/arch/x86_64/idt.cpp -o CMakeFiles/kernel.elf.dir/arch/x86_64/idt.cpp.s
 
+CMakeFiles/kernel.elf.dir/arch/x86_64/exceptions.asm.o: CMakeFiles/kernel.elf.dir/flags.make
+CMakeFiles/kernel.elf.dir/arch/x86_64/exceptions.asm.o: /home/megag/CLionProjects/HeliOS/arch/x86_64/exceptions.asm
+CMakeFiles/kernel.elf.dir/arch/x86_64/exceptions.asm.o: CMakeFiles/kernel.elf.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/megag/CLionProjects/HeliOS/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building ASM_NASM object CMakeFiles/kernel.elf.dir/arch/x86_64/exceptions.asm.o"
+	/usr/bin/nasm $(ASM_NASM_DEFINES) $(ASM_NASM_INCLUDES) $(ASM_NASM_FLAGS) -MD CMakeFiles/kernel.elf.dir/arch/x86_64/exceptions.asm.o.d -MT CMakeFiles/kernel.elf.dir/arch/x86_64/exceptions.asm.o -f elf64 -o CMakeFiles/kernel.elf.dir/arch/x86_64/exceptions.asm.o /home/megag/CLionProjects/HeliOS/arch/x86_64/exceptions.asm
+
 CMakeFiles/kernel.elf.dir/arch/x86_64/interrupts.asm.o: CMakeFiles/kernel.elf.dir/flags.make
 CMakeFiles/kernel.elf.dir/arch/x86_64/interrupts.asm.o: /home/megag/CLionProjects/HeliOS/arch/x86_64/interrupts.asm
 CMakeFiles/kernel.elf.dir/arch/x86_64/interrupts.asm.o: CMakeFiles/kernel.elf.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/megag/CLionProjects/HeliOS/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building ASM_NASM object CMakeFiles/kernel.elf.dir/arch/x86_64/interrupts.asm.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/megag/CLionProjects/HeliOS/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building ASM_NASM object CMakeFiles/kernel.elf.dir/arch/x86_64/interrupts.asm.o"
 	/usr/bin/nasm $(ASM_NASM_DEFINES) $(ASM_NASM_INCLUDES) $(ASM_NASM_FLAGS) -MD CMakeFiles/kernel.elf.dir/arch/x86_64/interrupts.asm.o.d -MT CMakeFiles/kernel.elf.dir/arch/x86_64/interrupts.asm.o -f elf64 -o CMakeFiles/kernel.elf.dir/arch/x86_64/interrupts.asm.o /home/megag/CLionProjects/HeliOS/arch/x86_64/interrupts.asm
+
+CMakeFiles/kernel.elf.dir/drivers/vga/vga.cpp.o: CMakeFiles/kernel.elf.dir/flags.make
+CMakeFiles/kernel.elf.dir/drivers/vga/vga.cpp.o: /home/megag/CLionProjects/HeliOS/drivers/vga/vga.cpp
+CMakeFiles/kernel.elf.dir/drivers/vga/vga.cpp.o: CMakeFiles/kernel.elf.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/megag/CLionProjects/HeliOS/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/kernel.elf.dir/drivers/vga/vga.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/kernel.elf.dir/drivers/vga/vga.cpp.o -MF CMakeFiles/kernel.elf.dir/drivers/vga/vga.cpp.o.d -o CMakeFiles/kernel.elf.dir/drivers/vga/vga.cpp.o -c /home/megag/CLionProjects/HeliOS/drivers/vga/vga.cpp
+
+CMakeFiles/kernel.elf.dir/drivers/vga/vga.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/kernel.elf.dir/drivers/vga/vga.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/megag/CLionProjects/HeliOS/drivers/vga/vga.cpp > CMakeFiles/kernel.elf.dir/drivers/vga/vga.cpp.i
+
+CMakeFiles/kernel.elf.dir/drivers/vga/vga.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/kernel.elf.dir/drivers/vga/vga.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/megag/CLionProjects/HeliOS/drivers/vga/vga.cpp -o CMakeFiles/kernel.elf.dir/drivers/vga/vga.cpp.s
+
+CMakeFiles/kernel.elf.dir/drivers/keyboard/keyboard.cpp.o: CMakeFiles/kernel.elf.dir/flags.make
+CMakeFiles/kernel.elf.dir/drivers/keyboard/keyboard.cpp.o: /home/megag/CLionProjects/HeliOS/drivers/keyboard/keyboard.cpp
+CMakeFiles/kernel.elf.dir/drivers/keyboard/keyboard.cpp.o: CMakeFiles/kernel.elf.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/megag/CLionProjects/HeliOS/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/kernel.elf.dir/drivers/keyboard/keyboard.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/kernel.elf.dir/drivers/keyboard/keyboard.cpp.o -MF CMakeFiles/kernel.elf.dir/drivers/keyboard/keyboard.cpp.o.d -o CMakeFiles/kernel.elf.dir/drivers/keyboard/keyboard.cpp.o -c /home/megag/CLionProjects/HeliOS/drivers/keyboard/keyboard.cpp
+
+CMakeFiles/kernel.elf.dir/drivers/keyboard/keyboard.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/kernel.elf.dir/drivers/keyboard/keyboard.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/megag/CLionProjects/HeliOS/drivers/keyboard/keyboard.cpp > CMakeFiles/kernel.elf.dir/drivers/keyboard/keyboard.cpp.i
+
+CMakeFiles/kernel.elf.dir/drivers/keyboard/keyboard.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/kernel.elf.dir/drivers/keyboard/keyboard.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/megag/CLionProjects/HeliOS/drivers/keyboard/keyboard.cpp -o CMakeFiles/kernel.elf.dir/drivers/keyboard/keyboard.cpp.s
 
 # Object files for target kernel.elf
 kernel_elf_OBJECTS = \
@@ -132,7 +166,10 @@ kernel_elf_OBJECTS = \
 "CMakeFiles/kernel.elf.dir/kernel/kernel.cpp.o" \
 "CMakeFiles/kernel.elf.dir/arch/x86_64/gdt.cpp.o" \
 "CMakeFiles/kernel.elf.dir/arch/x86_64/idt.cpp.o" \
-"CMakeFiles/kernel.elf.dir/arch/x86_64/interrupts.asm.o"
+"CMakeFiles/kernel.elf.dir/arch/x86_64/exceptions.asm.o" \
+"CMakeFiles/kernel.elf.dir/arch/x86_64/interrupts.asm.o" \
+"CMakeFiles/kernel.elf.dir/drivers/vga/vga.cpp.o" \
+"CMakeFiles/kernel.elf.dir/drivers/keyboard/keyboard.cpp.o"
 
 # External object files for target kernel.elf
 kernel_elf_EXTERNAL_OBJECTS =
@@ -141,11 +178,14 @@ kernel.elf: CMakeFiles/kernel.elf.dir/boot/boot.asm.o
 kernel.elf: CMakeFiles/kernel.elf.dir/kernel/kernel.cpp.o
 kernel.elf: CMakeFiles/kernel.elf.dir/arch/x86_64/gdt.cpp.o
 kernel.elf: CMakeFiles/kernel.elf.dir/arch/x86_64/idt.cpp.o
+kernel.elf: CMakeFiles/kernel.elf.dir/arch/x86_64/exceptions.asm.o
 kernel.elf: CMakeFiles/kernel.elf.dir/arch/x86_64/interrupts.asm.o
+kernel.elf: CMakeFiles/kernel.elf.dir/drivers/vga/vga.cpp.o
+kernel.elf: CMakeFiles/kernel.elf.dir/drivers/keyboard/keyboard.cpp.o
 kernel.elf: CMakeFiles/kernel.elf.dir/build.make
 kernel.elf: CMakeFiles/kernel.elf.dir/compiler_depend.ts
 kernel.elf: CMakeFiles/kernel.elf.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/megag/CLionProjects/HeliOS/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking CXX executable kernel.elf"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/megag/CLionProjects/HeliOS/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Linking CXX executable kernel.elf"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/kernel.elf.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
